@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-19T18:17:48Z",
+ "updated": "2026-12-10T00:39:24Z",
  "exams": [
   {
    "id": "upsc",
@@ -31,7 +31,7 @@
      "no": 1,
      "q": 100,
      "min": 120,
-     "free": true,
+     "plus": true,
      "mix": [
       [
        "Polity",
@@ -435,7 +435,7 @@
      "no": 1,
      "q": 150,
      "min": 120,
-     "free": true,
+     "plus": true,
      "mix": [
       [
        "History",
@@ -628,7 +628,7 @@
      "no": 1,
      "q": 150,
      "min": 180,
-     "free": true,
+     "plus": true,
      "mix": [
       [
        "Rajasthan Special",
@@ -826,7 +826,7 @@
      "no": 1,
      "q": 50,
      "min": 60,
-     "free": true,
+     "plus": true,
      "mix": [
       [
        "Paper 1",
